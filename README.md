@@ -94,3 +94,7 @@ Markdown can also represent a sample GitHub issue search:
 ## Community
 
 Please review our [Code of Conduct](CODE_OF_CONDUCT.md) before participating. We expect all contributors and community members to help maintain a respectful, inclusive environment.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
