@@ -90,3 +90,7 @@ Markdown can also represent a sample GitHub issue search:
 - [x] Add code examples
 - [x] Add links
 - [ ] Complete the GitHub Skills course
+
+## Community
+
+Please review our [Code of Conduct](CODE_OF_CONDUCT.md) before participating. We expect all contributors and community members to help maintain a respectful, inclusive environment.
